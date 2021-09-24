@@ -3,13 +3,13 @@
 全てのタスク : 来月以降のやるタスク  
 今月のタスク : 今月やる予定のタスク  
 Doing : 今やっているタスク  
-review : 今レビュー待ち(Pull Request)のタスク
-Done : 完了したタスク(Issuesをcloseさせる)
-Issues追加ごとにProjectにも反映させる
-タスクの状態に応じてProjectの状態も変更させること
+review : 今レビュー待ち(Pull Request)のタスク  
+Done : 完了したタスク(Issuesをcloseさせる)  
+Issues追加ごとにProjectにも反映させる  
+タスクの状態に応じてProjectの状態も変更させること  
 
-開発ルール
-Branch名
+## 開発ルール
+### Branch名
 feature/#??/hoge : 機能やレイアウトなどを新しく追加した場合
 fix/#??/hoge : 機能やレイアウトなど、以前あったものを修正した場合
 #??はissueの番号
