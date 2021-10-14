@@ -22,6 +22,25 @@ GitHubからswift2021bのリポジトリをクローンします。
 フォルダを開いたら、ビルドができるか確認します。  
 キーの"control"+"R"を押すか、AndroidStudio画面の上方にある三角のボタンを押してください。
 
-コードを書き換えてGitHubに上げてみます。  
+コードを書き換えてみます。
 5. 左下にある"Terminal"を押してターミナルを開きます。先ほど開いたターミナルと同じものです。  
-"git 
+<img width="389" alt="スクリーンショット 2021-10-14 16 09 51" src="https://user-images.githubusercontent.com/52201217/137278226-25df5498-bc6d-4746-a6e4-b82262b5f84f.png">
+"git checkout -b [任意のブランチ名]"と打ってブランチを作り移動します。  
+"git branch"と打って作ったブランチにいることを確認してください。
+
+6. AndroidStudioに戻り"app/res/layout"の中にある"activity_main.xml"を開いてください。  
+<img width="297" alt="スクリーンショット 2021-10-14 16 09 16" src="https://user-images.githubusercontent.com/52201217/137278080-8acd9679-7c75-40f7-b2ad-81e5f26e8cab.png">
+右上の"Design"の横にある"Code"のボタンを押しプログラムの表示にしてください。
+<img width="463" alt="スクリーンショット 2021-10-14 16 08 25" src="https://user-images.githubusercontent.com/52201217/137278339-c6c9868e-c1f7-4fa7-92d5-d41a31e5b6f2.png">
+HelloWorldと書いてある文を好きな文章に変えて保存してください。
+
+変更をコミットしてGitHubにプッシュします
+7. 5で開いたターミナルに戻ります。
+" git add . " で変更ファイルを追加し、
+" git commit -m "[任意の変更メッセージ]" "でコミットして変更を保存します。
+" git push origin [先ほど作ったブランチ名] "でプッシュをしてGitHubに送ります。
+GitHubを開いてmainと書かれたボタンを押して作ったブランチがあれば完了です。
+
+ここまでがGitHubを使った個人での開発手順です。
+コード見て欲しい時や作業が終わった時はプルリクエストを出してメンバーに見てもらいましょう。
+プルリクエストが通ればマージされてメンバーの作業フォルダに反映させることができます。
