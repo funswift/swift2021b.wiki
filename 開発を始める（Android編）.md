@@ -47,7 +47,8 @@ GitHubのクローンするところから始めて、コミットした変更�
 `git push origin [先ほど作ったブランチ名]`でプッシュをしてGitHubに送ります。
 GitHubを開いて`main`と書かれたボタンを押して作ったブランチがあれば完了です。  
 
-<img width="497" alt="スクリーンショット 2021-10-14 17 26 09" src="https://user-images.githubusercontent.com/52201217/137282140-e1d70382-033c-4061-81ed-f34594dbccfc.png">  
+    <img width="497" alt="スクリーンショット 2021-10-14 17 26 09" src="https://user-images.githubusercontent.com/52201217/137282140-e1d70382-033c-4061-81ed-f34594dbccfc.png">  
+
 
 ここまでがGitHubを使った個人での開発手順です。
 コード見て欲しい時や作業が終わった時はプルリクエストを出してメンバーに見てもらいましょう。
