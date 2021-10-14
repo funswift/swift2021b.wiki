@@ -61,6 +61,6 @@ GitHubのクローンするところから始めて、コミットした変更�
 わからないことがあれば"#teamb-tech"で聞いてみてください！
 
 ## 書いた人の環境
-MacbookAir e2020
-macOS Catalina 10.15.6
-AndroidStudio 4.1.1
+MacbookAir e2020  
+macOS Catalina 10.15.6  
+AndroidStudio 4.1.1  
