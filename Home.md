@@ -46,3 +46,13 @@ Hogeには、そのfragmentの画面等を記入
 [例] MapFragment.kt  
 IssuesとPull Requestのテンプレファイルはあるので適宜変更を行なう。  
 1人以上のレビューをもらって、Mergeすること(一人以上からレビューをもらわないとMergeできません)  
+
+## GitHubに適用中の設定
+### Branch protection rules
+設定した項目
+- main, developへの直接push不可
+- メンバー1人以上のレビューでマージ可能
+- マージの際、管理者（メンバー5人）のレビュー必須（外部の人のレビューでマージはできません）
+- マージ前のrebase必須
+- 管理者にもルールを適用
+- CIの成功必須（CIが設定されていないので無視してOK）
