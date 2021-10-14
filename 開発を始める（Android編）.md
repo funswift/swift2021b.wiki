@@ -9,11 +9,11 @@ GitHubからswift2021bのリポジトリをクローンします。
 
 2. AndroidStudioProjectsフォルダ内に移動します。  
 僕の環境ではフォルダはユーザー直下(ターミナルを開いた状態でユーザーにいます)にあったので、   
-"cd AndroidStudioProjects"と打って移動します。  
+" cd AndroidStudioProjects "と打って移動します。  
 フォルダがない場合は"ls"や"pwd"コマンドなどを使って探してみてください。  
 
 3. クローンする前にgitがあることを確認します。"git"と打ってたくさんメッセージが出てきた場合は大丈夫です。  
-"git clone https\://github.com/funswift/swift2021b" と打ってクローンします。  
+" git clone https\://github.com/funswift/swift2021b "と打ってクローンします。  
 この時、GitHubアカウントのログインを求められることがあります。[アカウント名](例:yuto5176)と[パスワード]を入力してください。  
 クローンできた場合は"swift2021b"のフォルダが追加されているはずです。  
 
