@@ -27,8 +27,8 @@ GitHubのクローンするところから始めて、コミットした変更�
 
 <img width="389" alt="スクリーンショット 2021-10-14 16 09 51" src="https://user-images.githubusercontent.com/52201217/137278226-25df5498-bc6d-4746-a6e4-b82262b5f84f.png">  
 
-"git checkout -b [任意のブランチ名]"と打ってブランチを作り移動します。  
-"git branch"と打って作ったブランチにいることを確認してください。
+ "git checkout -b [任意のブランチ名]"と打ってブランチを作り移動します。  
+ "git branch"と打って作ったブランチにいることを確認してください。
 
 6. AndroidStudioに戻り"app/res/layout"の中にある"activity_main.xml"を開いてください。  
 
