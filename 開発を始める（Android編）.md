@@ -20,18 +20,24 @@ GitHubからswift2021bのリポジトリをクローンします。
 4. AndroidStudioを開き、"Open an Existing Project"からAndroidフォルダを開きます。  
 場所は"(Macのユーザー名)/AndroidStudioProjects/swift2021b/Android"にあります。  
 フォルダを開いたら、ビルドができるか確認します。  
-キーの"control"+"R"を押すか、AndroidStudio画面の上方にある三角のボタンを押してください。
+キーの"control"+"R"を押すか、AndroidStudio画面の上方にある三角のボタンを押してください。  
 
 コードを書き換えてみます。
-5. 左下にある"Terminal"を押してターミナルを開きます。先ほど開いたターミナルと同じものです。
+5. 左下にある"Terminal"を押してターミナルを開きます。先ほど開いたターミナルと同じものです。  
+
 <img width="389" alt="スクリーンショット 2021-10-14 16 09 51" src="https://user-images.githubusercontent.com/52201217/137278226-25df5498-bc6d-4746-a6e4-b82262b5f84f.png">  
+
 "git checkout -b [任意のブランチ名]"と打ってブランチを作り移動します。  
 "git branch"と打って作ったブランチにいることを確認してください。
 
-6. AndroidStudioに戻り"app/res/layout"の中にある"activity_main.xml"を開いてください。
-<img width="297" alt="スクリーンショット 2021-10-14 16 09 16" src="https://user-images.githubusercontent.com/52201217/137278080-8acd9679-7c75-40f7-b2ad-81e5f26e8cab.png">
-右上の"Design"の横にある"Code"のボタンを押しプログラムの表示にしてください。
-<img width="463" alt="スクリーンショット 2021-10-14 16 08 25" src="https://user-images.githubusercontent.com/52201217/137278339-c6c9868e-c1f7-4fa7-92d5-d41a31e5b6f2.png">
+6. AndroidStudioに戻り"app/res/layout"の中にある"activity_main.xml"を開いてください。  
+
+<img width="297" alt="スクリーンショット 2021-10-14 16 09 16" src="https://user-images.githubusercontent.com/52201217/137278080-8acd9679-7c75-40f7-b2ad-81e5f26e8cab.png">  
+
+右上の"Design"の横にある"Code"のボタンを押しプログラムの表示にしてください。  
+
+<img width="463" alt="スクリーンショット 2021-10-14 16 08 25" src="https://user-images.githubusercontent.com/52201217/137278339-c6c9868e-c1f7-4fa7-92d5-d41a31e5b6f2.png">  
+
 HelloWorldと書いてある文を好きな文章に変えて保存してください。
 
 変更をコミットしてGitHubにプッシュします
