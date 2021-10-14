@@ -17,4 +17,8 @@ GitHubからswift2021bのリポジトリをクローンします。
 この時、GitHubアカウントのログインを求められることがあります。[アカウント名](例:yuto5176)と[パスワード]を入力してください。  
 クローンできた場合は"swift2021b"のフォルダが追加されているはずです。  
 
+4. AndroidStudioを開き、"Open an Existing Project"からAndroidフォルダを開きます。  
+場所は"(Macのユーザー名)/AndroidStudioProjects/swift2021b/Android"にあります。
+フォルダを開いたら、ビルドができるか確認します。キーの"control"+"R"を押すか、AndroidStudio画面の上方にある三角のボタンを押してください。
+
 
