@@ -49,7 +49,7 @@ IssuesとPull Requestのテンプレファイルはあるので適宜変更を�
 
 ## GitHubに適用中の設定
 ### Branch protection rules
-設定した項目
+設定した項目（対象：main, developブランチ）
 - main, developへの直接push不可
 - メンバー1人以上のレビューでマージ可能
 - マージの際、管理者（メンバー5人）のレビュー必須（メンバー以外の人のレビューでマージはできません）
