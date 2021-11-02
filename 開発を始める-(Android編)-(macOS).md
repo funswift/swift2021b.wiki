@@ -53,6 +53,12 @@
 
     <img width="497" alt="スクリーンショット 2021-10-14 17 26 09" src="https://user-images.githubusercontent.com/52201217/137282140-e1d70382-033c-4061-81ed-f34594dbccfc.png">  
 
+### プルリクエストの確認
+
+参考
+https://qiita.com/ikuwow/items/fb52a54c086398eb5b92
+https://qiita.com/tarr1124/items/d807887418671adbc46f
+
 ## 最後に
 　ここまでがGitHubを使った導入/開発の手順です。  
 　コード見て欲しい時や作業が終わった時はプルリクエストを出してメンバーに見てもらいましょう。  
